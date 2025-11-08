@@ -118,7 +118,7 @@
     <div class="hint">Tip: You can press Enter on the keyboard instead of tapping the button.</div>
 
     <div class="message-wrap" aria-live="polite">
-      <div id="message" class="message" style="visibility:hidden;opacity:0;transition:opacity 300ms ease">You are the Best</div>
+      <div id="message" class="message" style="visibility:hidden;opacity:0;transition:opacity 300ms ease">😊You are the Best😊</div>
     </div>
   </div>
 
@@ -141,7 +141,7 @@
 
       function showCompliment(name){
         const safe = sanitizeName(name) || 'You';
-        message.textContent = `${safe} is the Best`;
+        message.textContent = `😊${safe} is the Best😊`;
         // hide message while flash happens
         message.style.visibility = 'hidden';
         message.style.opacity = 0;
